@@ -1,2 +1,2 @@
 Welcome to the Brukermanual-DAP wiki!
-# test
+# Hei, dette er DNI sin brukermanual. Dette er en test. 
